@@ -13,7 +13,7 @@ A web-based school management system.
 - JavaScript, HTML and CSS
 
 ## Status
-In use at Chinthembwe Community Secondary School in Ntchisi.
+In use at a secondary school in Malawi
 
 ## Author
 Steven Chungu
